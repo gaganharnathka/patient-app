@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/patient-app/static/css/main.e6c13ad2.css",
+    "main.js": "/patient-app/static/js/main.3e821852.js",
+    "static/js/453.2cb8a9c2.chunk.js": "/patient-app/static/js/453.2cb8a9c2.chunk.js",
+    "index.html": "/patient-app/index.html",
+    "main.e6c13ad2.css.map": "/patient-app/static/css/main.e6c13ad2.css.map",
+    "main.3e821852.js.map": "/patient-app/static/js/main.3e821852.js.map",
+    "453.2cb8a9c2.chunk.js.map": "/patient-app/static/js/453.2cb8a9c2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.3e821852.js"
+  ]
+}
